@@ -1,0 +1,43 @@
+# --------------------
+# Node.js (React Frontend)
+# --------------------
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# --------------------
+# Python (Flask/Django Backend)
+# --------------------
+backend/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.egg-info/
+venv/
+.env
+myenv/
+exports/
+# --------------------
+# Logs
+# --------------------
+*.log
+
+# --------------------
+# OS generated files
+# --------------------
+.DS_Store
+Thumbs.db
+
+# --------------------
+# IDE/Editor
+# --------------------
+.vscode/
+.idea/
+*.swp
+
+node_modules/
